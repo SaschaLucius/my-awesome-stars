@@ -241,6 +241,7 @@
 - [rust](#rust)
 - [sass](#sass)
 - [scala](#scala)
+- [science](#science)
 - [security](#security)
 - [security-tools](#security-tools)
 - [self-hosted](#self-hosted)
@@ -3566,6 +3567,10 @@
 - [diffplug/spotless](https://github.com/diffplug/spotless) - Keep your code spotless
 - [apache/spark](https://github.com/apache/spark) - Apache Spark - A unified analytics engine for large-scale data processing
 - [apache/kafka](https://github.com/apache/kafka) - Apache Kafka - A distributed event streaming platform
+
+## science 
+
+- [Stellarium/stellarium](https://github.com/Stellarium/stellarium) - Stellarium is a free GPL software which renders realistic skies in real time with OpenGL. It is available for Linux/Unix, Windows, macOS and Haiku. With Stellarium, you really see what you can see wit
 
 ## security 
 
